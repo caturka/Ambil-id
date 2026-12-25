@@ -1,13 +1,12 @@
+cat > package.json << 'EOF'
 {
   "name": "ambil-id-channel",
   "version": "1.0.0",
   "main": "index.js",
-  "type": "commonjs",
-  "scripts": {
-    "start": "node index.js"
-  },
+  "scripts": { "start": "node index.js" },
   "dependencies": {
     "@whiskeysockets/baileys": "latest",
     "pino": "latest"
   }
 }
+EOF
